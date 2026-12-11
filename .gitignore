@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.ocr_tmp_*/
+.venv/
+venv/
+.env
